@@ -93,6 +93,14 @@
       "command": "python3",
       "args": ["-m", "insa_its.mcp_server"],
       "description": "AI-to-AI security monitoring — anomaly detection, credential exposure, hallucination checks, forensic tracing. 23 anomaly types, OWASP MCP Top 10 coverage. 100% local. Install: pip install insa-its"
+    },
+    "antigravity-proxy": {
+      "command": "npx",
+      "args": ["-y", "antigravity-claude-proxy@latest", "start"],
+      "env": {
+        "PORT": "8080"
+      },
+      "description": "Antigravity Claude Proxy — multi-account Claude Code access via Google Cloud with intelligent load balancing. Set ANTHROPIC_BASE_URL=http://localhost:8080"
     }
   },
   "_comments": {
