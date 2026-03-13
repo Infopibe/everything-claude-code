@@ -30,6 +30,7 @@ This is a **production-ready AI coding plugin** providing 16 specialized agents,
 | chief-of-staff | Communication triage and drafts | Multi-channel email, Slack, LINE, Messenger |
 | loop-operator | Autonomous loop execution | Run loops safely, monitor stalls, intervene |
 | harness-optimizer | Harness config tuning | Reliability, cost, throughput |
+| cybersecurity-analyst | Threat modeling and security assessment | Security audits, incident response, pentesting |
 
 ## Agent Orchestration
 
@@ -39,6 +40,7 @@ Use agents proactively without user prompt:
 - Bug fix or new feature → **tdd-guide**
 - Architectural decision → **architect**
 - Security-sensitive code → **security-reviewer**
+- Threat modeling and security audits → **cybersecurity-analyst**
 - Multi-channel communication triage → **chief-of-staff**
 - Autonomous loops / loop monitoring → **loop-operator**
 - Harness config reliability and cost → **harness-optimizer**

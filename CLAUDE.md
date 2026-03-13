@@ -40,6 +40,7 @@ The project is organized into several core components:
 - `/build-fix` - Fix build errors
 - `/learn` - Extract patterns from sessions
 - `/skill-create` - Generate skills from git history
+- `/security-audit` - Comprehensive cybersecurity audit
 
 ## Development Notes
 

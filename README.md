@@ -247,6 +247,7 @@ everything-claude-code/
 |   |-- tdd-guide.md         # Test-driven development
 |   |-- code-reviewer.md     # Quality and security review
 |   |-- security-reviewer.md # Vulnerability analysis
+|   |-- cybersecurity-analyst.md # Threat modeling, pentesting, incident response (NEW)
 |   |-- build-error-resolver.md
 |   |-- e2e-runner.md        # Playwright E2E testing
 |   |-- refactor-cleaner.md  # Dead code cleanup
@@ -317,6 +318,9 @@ everything-claude-code/
 |   |-- perl-testing/              # Perl TDD with Test2::V0, prove, Devel::Cover (NEW)
 |   |-- autonomous-loops/           # Autonomous loop patterns: sequential pipelines, PR loops, DAG orchestration (NEW)
 |   |-- plankton-code-quality/      # Write-time code quality enforcement with Plankton hooks (NEW)
+|   |-- excalidraw-diagram/         # Visual diagram generation from natural language (NEW)
+|   |-- antigravity-proxy/          # Multi-account Claude proxy with load balancing (NEW)
+|   |-- cybersecurity-claude/       # Comprehensive cybersecurity analysis and hardening (NEW)
 |
 |-- commands/         # Slash commands for quick execution
 |   |-- tdd.md              # /tdd - Test-driven development
@@ -700,6 +704,7 @@ Not sure where to start? Use this quick reference:
 | Fix a failing build | `/build-fix` | build-error-resolver |
 | Run end-to-end tests | `/e2e` | e2e-runner |
 | Find security vulnerabilities | `/security-scan` | security-reviewer |
+| Run cybersecurity audit | `/security-audit` | cybersecurity-analyst |
 | Remove dead code | `/refactor-clean` | refactor-cleaner |
 | Update documentation | `/update-docs` | doc-updater |
 | Review Go code | `/go-review` | go-reviewer |
@@ -726,6 +731,7 @@ Not sure where to start? Use this quick reference:
 **Preparing for production:**
 ```
 /security-scan                                → security-reviewer: OWASP Top 10 audit
+/security-audit                               → cybersecurity-analyst: comprehensive threat modeling
 /e2e                                          → e2e-runner: critical user flow tests
 /test-coverage                                → verify 80%+ coverage
 ```
